@@ -1,6 +1,6 @@
 /* --- VARIABLES Y RESET --- */
 :root {
-  --morado: #5d608d; /* Color liso solicitado */
+  --morado: #5d608d;
   --blanco: #ffffff;
   --fuente-titulos: 'Lilita One', cursive;
   --fuente-textos: 'League Spartan', sans-serif;
@@ -61,8 +61,6 @@ header {
   overflow: hidden;
 }
 
-/* Patrón eliminado: ahora el header usa solo el color liso del background-color */
-
 .header-contenido {
   display: flex;
   align-items: center;
@@ -78,8 +76,6 @@ header {
   align-items: center;
 }
 
-/* Reglas del logo simulado eliminadas (logo-art3 y logo-diseñando) */
-
 .titulo-header {
   color: var(--blanco);
   font-family: var(--fuente-titulos);
@@ -94,11 +90,19 @@ header {
   padding: 60px 20px;
 }
 
+.titulo-quienes {
+  font-family: var(--fuente-titulos);
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
 .contenedor-quienes {
   max-width: 1000px;
   margin: 0 auto;
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: flex-start;
   gap: 30px;
 }
@@ -107,7 +111,7 @@ header {
   background-color: var(--morado);
   color: var(--blanco);
   padding: 35px;
-  width: 50%;
+  width: 100%;
   font-size: 1.1rem;
   line-height: 1.3;
   text-align: justify;
@@ -121,35 +125,7 @@ header {
   margin-bottom: 0;
 }
 
-.lado-derecho {
-  width: 45%;
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-}
-
-.texto-creados {
-  font-family: var(--fuente-titulos);
-  font-size: 5.5rem;
-  line-height: 0.85;
-  text-align: left;
-  width: 100%;
-}
-
-.etiqueta-quienes {
-  background-color: var(--morado);
-  color: var(--blanco);
-  font-family: var(--fuente-titulos);
-  font-size: 2rem;
-  line-height: 0.9;
-  padding: 15px 25px;
-  transform: rotate(-6deg);
-  margin-top: 20px;
-  margin-right: 450px;
-}
-
-/* --- FRANJA DE CONTACTO CON PATRÓN --- */
+/* --- FRANJA DE CONTACTO --- */
 .franja-contacto {
   position: relative;
   background-color: var(--blanco);
@@ -158,7 +134,6 @@ header {
   justify-content: center;
 }
 
-/* Patrón eliminado: ahora la franja usa solo el color liso */
 .patron-fondo {
   position: absolute;
   top: 0; left: 0; width: 100%; height: 100%;
@@ -202,7 +177,6 @@ header {
   box-shadow: 0 0 20px rgba(0,0,0,0.1);
 }
 
-/* Columna Izquierda (Botones) */
 .columna-botones {
   width: 40%;
   background-color: var(--blanco);
@@ -229,7 +203,6 @@ header {
   opacity: 0.8;
 }
 
-/* Columna Derecha (Por qué elegirnos) */
 .columna-elegirnos {
   width: 60%;
   background-color: var(--morado);
@@ -267,7 +240,7 @@ header {
     gap: 10px;
     justify-content: center;
   }
-  
+
   .header-contenido {
     flex-direction: column;
     text-align: center;
@@ -278,26 +251,16 @@ header {
     margin-top: 40px;
   }
 
+  .titulo-quienes {
+    font-size: 2.2rem;
+  }
+
   .contenedor-quienes {
     flex-direction: column;
   }
 
   .caja-texto {
     width: 100%;
-  }
-
-  .lado-derecho {
-    width: 100%;
-    align-items: center;
-  }
-
-  .texto-creados {
-    text-align: center;
-    font-size: 4rem;
-  }
-
-  .etiqueta-quienes {
-    margin-right: 0;
   }
 
   .iconos-container {
